@@ -1,0 +1,951 @@
+{
+  "htmlBytes": 143652,
+  "zipBytes": 54938,
+  "htmlSha256": "c6a73cae5342ebe31ff53945047c2b989132fef7e1bd8a146f21ebff1101748b",
+  "zipSha256": "a0623b1e3374eec8d0ffaa7d3d7ebbf7b820b45c72c83598ea2ef7b7079e6384",
+  "trials": [
+    {
+      "id": "desktop",
+      "ambientGPU": {
+        "load": 51,
+        "waitedMs": 21
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "?gl",
+      "css": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "backend": "WebGL2",
+      "output": [
+        1440,
+        900
+      ],
+      "pipelineMs": 0,
+      "bootMs": 222.8,
+      "bakeMs": 41.3,
+      "readyMs": 251.7,
+      "tier": 3,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "pressToHitMs": 146,
+      "audioRms": 0.09319287130080828,
+      "levels": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "mobile",
+      "ambientGPU": {
+        "load": 54,
+        "waitedMs": 20
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "automatic",
+      "css": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "backend": "WebGL2",
+      "output": [
+        780,
+        1688
+      ],
+      "pipelineMs": 0,
+      "bootMs": 165.6,
+      "bakeMs": 63.3,
+      "readyMs": 1127.6,
+      "tier": 1,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "touch": {
+        "hits": 16,
+        "depth": 8,
+        "spinLevel": 1,
+        "rate": 48000
+      },
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "landscape",
+      "ambientGPU": {
+        "load": 49,
+        "waitedMs": 34
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "automatic",
+      "css": [
+        800,
+        450
+      ],
+      "dpr": 2,
+      "backend": "WebGL2",
+      "output": [
+        1600,
+        900
+      ],
+      "pipelineMs": 0,
+      "bootMs": 171.2,
+      "bakeMs": 39.4,
+      "readyMs": 198.9,
+      "tier": 1,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "touch": {
+        "hits": 16,
+        "depth": 8,
+        "spinLevel": 1,
+        "rate": 48000
+      },
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "offline",
+      "ambientGPU": {
+        "load": 43,
+        "waitedMs": 40
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "file",
+      "selector": "automatic",
+      "css": [
+        1280,
+        800
+      ],
+      "dpr": 1,
+      "backend": "WebGL2",
+      "output": [
+        1280,
+        800
+      ],
+      "pipelineMs": 0,
+      "bootMs": 212.5,
+      "bakeMs": 78.1,
+      "readyMs": 271.2,
+      "tier": 3,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "pressToHitMs": 146,
+      "audioRms": 0.07381797387129913,
+      "levels": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "first-input",
+      "ambientGPU": {
+        "load": 50,
+        "waitedMs": 34
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "automatic",
+      "css": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "backend": "WebGL2",
+      "output": [
+        780,
+        1688
+      ],
+      "pipelineMs": 0,
+      "bootMs": 393.7,
+      "bakeMs": 135.9,
+      "readyMs": 870.7,
+      "tier": 0,
+      "samples": 1,
+      "hdr": true,
+      "scale": 0.84,
+      "bytes": 143652,
+      "press": {
+        "beforeFrame": false,
+        "at": 508.6999999284744,
+        "trusted": true
+      },
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "governor",
+      "ambientGPU": {
+        "load": 51,
+        "waitedMs": 36
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "?gl",
+      "css": [
+        1024,
+        576
+      ],
+      "dpr": 2,
+      "backend": "WebGL2",
+      "output": [
+        2048,
+        1152
+      ],
+      "pipelineMs": 0,
+      "bootMs": 166.7,
+      "bakeMs": 34.1,
+      "readyMs": 226,
+      "tier": 3,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "low": 0.5,
+      "rebound": 0.5498046875,
+      "allocationsDuringPlay": 0,
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "chromebook",
+      "ambientGPU": {
+        "load": 54,
+        "waitedMs": 20
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "automatic",
+      "css": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "backend": "WebGL2",
+      "output": [
+        1280,
+        720
+      ],
+      "pipelineMs": 0,
+      "bootMs": 231.7,
+      "bakeMs": 88.3,
+      "readyMs": 307,
+      "tier": 0,
+      "samples": 1,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "cpuRate": 4,
+      "memoryHintGB": 4,
+      "performance": {
+        "fps": 119.98,
+        "count": 649,
+        "callbacks": 649,
+        "span": 5409.4,
+        "p50": 8.3,
+        "p95": 9.3,
+        "p99": 10,
+        "worst": 10.4,
+        "gpu": 1.89,
+        "draws": 88,
+        "triangles": 164489,
+        "scale": 1,
+        "depth": 42
+      },
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "4k",
+      "ambientGPU": {
+        "load": 59,
+        "waitedMs": 18
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "?gl",
+      "css": [
+        3840,
+        2160
+      ],
+      "dpr": 1,
+      "backend": "WebGL2",
+      "output": [
+        3840,
+        2160
+      ],
+      "pipelineMs": 0,
+      "bootMs": 124.2,
+      "bakeMs": 24.8,
+      "readyMs": 145.3,
+      "tier": 3,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "performance": {
+        "fps": 120,
+        "count": 648,
+        "callbacks": 648,
+        "span": 5400.1,
+        "p50": 8.3,
+        "p95": 10.1,
+        "p99": 10.3,
+        "worst": 10.4,
+        "gpu": 7.17,
+        "draws": 104,
+        "triangles": 240828,
+        "scale": 1,
+        "depth": 42
+      },
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "webkit-phone",
+      "ambientGPU": {
+        "load": 53,
+        "waitedMs": 19
+      },
+      "engine": "WebKit 26.5",
+      "source": "file",
+      "selector": "automatic",
+      "css": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "backend": "WebGL2",
+      "output": [
+        780,
+        1688
+      ],
+      "pipelineMs": 0,
+      "bootMs": 155,
+      "bakeMs": 80,
+      "readyMs": 198,
+      "tier": 1,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "tap": {
+        "depth": 0.5,
+        "rate": 48000,
+        "audio": "running"
+      },
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "webkit-landscape",
+      "ambientGPU": {
+        "load": 49,
+        "waitedMs": 19
+      },
+      "engine": "WebKit 26.5",
+      "source": "http",
+      "selector": "automatic",
+      "css": [
+        800,
+        450
+      ],
+      "dpr": 2,
+      "backend": "WebGL2",
+      "output": [
+        1600,
+        900
+      ],
+      "pipelineMs": 0,
+      "bootMs": 138,
+      "bakeMs": 66,
+      "readyMs": 172,
+      "tier": 1,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "tap": {
+        "depth": 0.5,
+        "rate": 48000,
+        "audio": "running"
+      },
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "webkit-mac",
+      "ambientGPU": {
+        "load": 47,
+        "waitedMs": 21
+      },
+      "engine": "WebKit 26.5",
+      "source": "http",
+      "selector": "?gl",
+      "css": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "backend": "WebGL2",
+      "output": [
+        1440,
+        900
+      ],
+      "pipelineMs": 0,
+      "bootMs": 206,
+      "bakeMs": 110,
+      "readyMs": 240,
+      "tier": 3,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "pressToHitMs": 11,
+      "audioRms": 0.0654108493773002,
+      "levels": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "lifecycle",
+      "ambientGPU": {
+        "load": 56,
+        "waitedMs": 22
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "?gl",
+      "css": [
+        1200,
+        760
+      ],
+      "dpr": 1,
+      "backend": "WebGL2",
+      "output": [
+        1200,
+        760
+      ],
+      "pipelineMs": 0,
+      "bootMs": 110,
+      "bakeMs": 24.6,
+      "readyMs": 128.2,
+      "tier": 3,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "visibilityGate": true,
+      "restored": true,
+      "resizes": 7,
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "zones",
+      "ambientGPU": {
+        "load": 59,
+        "waitedMs": 24307
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "?gl",
+      "css": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "backend": "WebGL2",
+      "output": [
+        1440,
+        900
+      ],
+      "pipelineMs": 0,
+      "bootMs": 114.2,
+      "bakeMs": 28,
+      "readyMs": 134.4,
+      "tier": 3,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "descended": 211,
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "layout",
+      "ambientGPU": {
+        "load": 53,
+        "waitedMs": 23
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "?gl",
+      "css": [
+        390,
+        844
+      ],
+      "dpr": 1,
+      "backend": "WebGL2",
+      "output": [
+        390,
+        844
+      ],
+      "pipelineMs": 0,
+      "bootMs": 88.4,
+      "bakeMs": 28.3,
+      "readyMs": 110.5,
+      "tier": 1,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "layoutProbes": 42,
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "fallback",
+      "ambientGPU": {
+        "load": 56,
+        "waitedMs": 18
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "?gpu",
+      "css": [
+        1024,
+        768
+      ],
+      "dpr": 1,
+      "backend": "WebGL2",
+      "output": [
+        1024,
+        768
+      ],
+      "pipelineMs": 0,
+      "bootMs": 114.7,
+      "bakeMs": 26.2,
+      "readyMs": 135.4,
+      "tier": 3,
+      "samples": 4,
+      "hdr": false,
+      "scale": 1,
+      "bytes": 143652,
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "gpu-decline",
+      "ambientGPU": {
+        "load": 52,
+        "waitedMs": 20285
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "automatic",
+      "css": [
+        1216,
+        720
+      ],
+      "dpr": 1,
+      "backend": "WebGL2",
+      "output": [
+        1216,
+        720
+      ],
+      "pipelineMs": 0,
+      "bootMs": 108.1,
+      "bakeMs": 18.9,
+      "readyMs": 127.9,
+      "tier": 3,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "gpu-desktop",
+      "ambientGPU": {
+        "load": 52,
+        "waitedMs": 18
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "automatic",
+      "css": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "backend": "WebGPU",
+      "output": [
+        1440,
+        900
+      ],
+      "pipelineMs": 6.1,
+      "bootMs": 135.5,
+      "bakeMs": 8.7,
+      "readyMs": 153.5,
+      "tier": 3,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "pressToHitMs": 114,
+      "audioRms": 0.0629451914472571,
+      "levels": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "gpu-webkit-mac",
+      "ambientGPU": {
+        "load": 53,
+        "waitedMs": 2050
+      },
+      "engine": "WebKit 26.5",
+      "source": "http",
+      "selector": "automatic",
+      "css": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "backend": "WebGPU",
+      "output": [
+        1440,
+        900
+      ],
+      "pipelineMs": 14,
+      "bootMs": 118,
+      "bakeMs": 17,
+      "readyMs": 155,
+      "tier": 3,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "pressToHitMs": 26,
+      "audioRms": 0.057850785812406116,
+      "levels": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "gpu-mobile",
+      "ambientGPU": {
+        "load": 57,
+        "waitedMs": 2039
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "?gpu",
+      "css": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "backend": "WebGPU",
+      "output": [
+        780,
+        1688
+      ],
+      "pipelineMs": 6.2,
+      "bootMs": 114.2,
+      "bakeMs": 8.3,
+      "readyMs": 131.8,
+      "tier": 1,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "touch": {
+        "hits": 16,
+        "depth": 8,
+        "spinLevel": 1,
+        "rate": 48000
+      },
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "gpu-landscape",
+      "ambientGPU": {
+        "load": 57,
+        "waitedMs": 21
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "?gpu",
+      "css": [
+        800,
+        450
+      ],
+      "dpr": 2,
+      "backend": "WebGPU",
+      "output": [
+        1600,
+        900
+      ],
+      "pipelineMs": 7.2,
+      "bootMs": 125.2,
+      "bakeMs": 11.3,
+      "readyMs": 144.1,
+      "tier": 1,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "touch": {
+        "hits": 15,
+        "depth": 7.5,
+        "spinLevel": 1,
+        "rate": 48000
+      },
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "gpu-chromebook",
+      "ambientGPU": {
+        "load": 41,
+        "waitedMs": 26
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "?gpu",
+      "css": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "backend": "WebGPU",
+      "output": [
+        1280,
+        720
+      ],
+      "pipelineMs": 24.5,
+      "bootMs": 478.7,
+      "bakeMs": 22.2,
+      "readyMs": 564.8,
+      "tier": 0,
+      "samples": 1,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "cpuRate": 4,
+      "memoryHintGB": 4,
+      "performance": {
+        "fps": 87.59,
+        "count": 473,
+        "callbacks": 473,
+        "span": 5400,
+        "p50": 8.4,
+        "p95": 24.3,
+        "p99": 41.3,
+        "worst": 91.5,
+        "gpu": 2.29,
+        "draws": 88,
+        "triangles": 164615,
+        "scale": 1,
+        "depth": 42
+      },
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "gpu-4k",
+      "ambientGPU": {
+        "load": 52,
+        "waitedMs": 93
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "automatic",
+      "css": [
+        3840,
+        2160
+      ],
+      "dpr": 1,
+      "backend": "WebGPU",
+      "output": [
+        3840,
+        2160
+      ],
+      "pipelineMs": 17.1,
+      "bootMs": 330.8,
+      "bakeMs": 13.4,
+      "readyMs": 422.6,
+      "tier": 3,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "performance": {
+        "fps": 111.67,
+        "count": 603,
+        "callbacks": 603,
+        "span": 5400,
+        "p50": 8.3,
+        "p95": 13.9,
+        "p99": 20.6,
+        "worst": 32.3,
+        "gpu": 2.82,
+        "draws": 104,
+        "triangles": 240934,
+        "scale": 1,
+        "depth": 42
+      },
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "gpu-webkit",
+      "ambientGPU": {
+        "load": 53,
+        "waitedMs": 60
+      },
+      "engine": "WebKit 26.5",
+      "source": "http",
+      "selector": "?gpu",
+      "css": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "backend": "WebGPU",
+      "output": [
+        780,
+        1688
+      ],
+      "pipelineMs": 9,
+      "bootMs": 73,
+      "bakeMs": 13,
+      "readyMs": 114,
+      "tier": 1,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "tap": {
+        "depth": 0.5,
+        "rate": 48000,
+        "audio": "running"
+      },
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "gpu-loss",
+      "ambientGPU": {
+        "load": 55,
+        "waitedMs": 24
+      },
+      "engine": "Chromium 151.0.7922.34",
+      "source": "http",
+      "selector": "automatic",
+      "css": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "backend": "WebGPU",
+      "output": [
+        1280,
+        720
+      ],
+      "pipelineMs": 7.5,
+      "bootMs": 350.8,
+      "bakeMs": 21.6,
+      "readyMs": 395.3,
+      "tier": 3,
+      "samples": 4,
+      "hdr": true,
+      "scale": 1,
+      "bytes": 143652,
+      "recovered": "WebGL2",
+      "glError": 0,
+      "subrequests": 0,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "issues": []
+}
